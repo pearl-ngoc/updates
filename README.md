@@ -18,6 +18,7 @@ Click **Watch → Custom → Releases** at the top of this page. GitHub will not
 ## Price
 
 Planned: $149, one payment, no subscription. An early-bird price of $89 will be announced in a release when sales open.
+One license covers one company: yours, or one client of yours. It includes up to 5 developers and every future update. If you build for several clients, each one needs its own license. [See a worked example](https://snow-pearl.snowkeep5.workers.dev/#updates).
 
 What would you pay? Vote in [Discussions](https://github.com/pearl-ngoc/updates/discussions).
 
